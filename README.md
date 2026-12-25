@@ -65,7 +65,9 @@ La herramienta realiza consultas puntuales, no incorpora una base de datos catas
 
 ## Licencia
 
-El software original de este proyecto se distribuye bajo la licencia MIT. Consulta [`LICENSE`](LICENSE) para conocer su alcance y las exclusiones relativas a información y servicios de terceros.
+El software original de este proyecto se distribuye bajo la licencia MIT; consulta [`LICENSE`](LICENSE).
+
+La licencia cubre únicamente el software y los materiales originales de S3GAD3 incluidos en este repositorio. No licencia los datos, la cartografía ni los servicios del Catastro, ni contenidos o marcas de terceros, y no modifica las condiciones que imponen sus titulares. Consulta [Fuentes catastrales y condiciones de uso](#fuentes-catastrales-y-condiciones-de-uso).
 
 ## Aviso
 
